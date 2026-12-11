@@ -1,7 +1,13 @@
 ---
 name: 100x-better
 description: "妄想式优化（100x Better）：把'优化一下产品/流程/代码/文档'这类渐进改良请求，升级成终点狂妄、验收具体、质量守底、先质疑方案、成本可控的阶跃式优化。覆盖写代码、做设计、写内容、做自媒体、做视频、日常工作、数据分析七大场景，每场景附妄想指令核与可测验收口径。Use when the user asks to optimize anything, wants something 10x/100x better, mentions 妄想式/狂想式提示词, 100x better, make it 100x faster, 删一半代码, 把返工变规则, 找出隐式设计假设, 先质疑方案, or requests a step-change rather than incremental improvement."
+slug: 100x-better
+version: 1.0.0
+displayName: "再好100倍 · 妄想式优化"
+summary: "把'优化一下'变成终点狂妄、验收具体、质量守底的高倍数优化提示词"
+tags: [效率提升, 提示词, 产品优化,  writing, productivity]
 license: MIT
+homepage: https://github.com/Lohaslee/100x-better
 metadata:
   author: Lohaslee
   version: "1.0.0"
