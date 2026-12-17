@@ -47,10 +47,14 @@
 
 ```
 100x-better/
-├── SKILL.md   # Skill 本体（元数据 + 完整指令）
-├── README.md  # 本说明
-└── LICENSE    # MIT
+├── SKILL.md          # Skill 本体（元数据 + 完整指令）
+├── scripts/
+│   └── verify.py     # 验伪器：喂对照表，机器判定 PASS/FAIL
+├── README.md         # 本说明
+└── LICENSE           # MIT
 ```
+
+v2.0 起，验伪不再靠自觉：把对照表写成 `claims.json`，跑 `python3 scripts/verify.py claims.json`，测法模糊、方向偷换、没跑回归、没有反面证据——任一项都会让整体 FAIL。格式见脚本顶部注释。
 
 ## License
 
